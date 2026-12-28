@@ -1,12 +1,619 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reyan Kundu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet" />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/journey.css">
+    <link rel="stylesheet" href="./css/projects.css">
+    <link rel="stylesheet" href="./css/sections.css">
 </head>
+
 <body>
-    <h1>REYAN THE GOAT</h1>
-    <h3>20/10/2026</h3>
+    <!-- <h1>REYAN THE GOAT</h1>
+        <h3>20/10/2026</h3> --> <!--My first lines of code before starting webdev-->
+
+
+    <header class="header">
+        <a class="brand-logo" href="#home" aria-label="Home">
+            <img src="assets/REYAN logo.png" alt="Logo">
+        </a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+            <a class="nav-link is-active" href="#home">Home</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#journey">Journey</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#experience">Experience</a>
+            <a class="nav-link" href="#skills">Skills</a>
+            <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="resume" href="assets/resume.pdf" download>Resume &rarr;</a>
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links"
+                aria-label="Toggle menu">&#9776;</button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <canvas id="dot-grid-canvas" aria-hidden="true"></canvas>
+
+        <div class="hero-main">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="hero-title-line">Explore<span class="accent-dot">.</span></span>
+                    <span class="hero-title-line"><span class="hero-title-italic">Build</span><span
+                            class="accent-dot">.</span></span>
+                    <span class="hero-title-line">Improve<span class="accent-dot">.</span></span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    I'm Reyan, an IIT Madras undergraduate exploring software engineering, AIML,
+                    quantitative finance and the intersection of technology and ideas.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn-primary" href="#projects">View Projects &rarr;</a>
+                    <a class="btn-secondary" href="assets/resume.pdf" download>Download Resume</a>
+                </div>
+            </div>
+
+            <div class="hero-profile">
+                <div class="polaroid-wrap" id="polaroid-card" role="button" tabindex="0"
+                    aria-label="Reyan Kundu portrait. Click to swing.">
+                    <span class="polaroid-tape" aria-hidden="true"></span>
+                    <div class="polaroid-frame" id="polaroid-frame">
+                        <div class="polaroid-photo-slot">
+                            <img class="hero-photo" src="assets/Reyan.jpeg" alt="Reyan Kundu" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="signature-wrap" aria-label="Reyan Kundu">
+                    <div class="signature-line">
+                        <span class="sig-word sig-first">Reyan</span>
+                        <span class="sig-word sig-last">Kundu</span>
+                    </div>
+                    <svg class="sig-flourish" viewBox="0 0 320 18" aria-hidden="true" preserveAspectRatio="none">
+                        <path class="sig-flourish-path" pathLength="1" d="M8 13 Q 160 2, 312 9" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-meta-bar">
+            <p class="hero-meta-left">IIT Madras '30 &middot; 8.47 CGPA</p>
+            <nav class="hero-meta-links" aria-label="Profiles">
+                <a href="https://github.com/Reyan-Kundu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="https://linkedin.com/in/reyankundu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="https://codeforces.com/profile/Reyan_Kundu" target="_blank"
+                    rel="noopener noreferrer">Codeforces</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="https://leetcode.com/u/Reyan_Kundu/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+            </nav>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <p class="section-tag">01 // ABOUT ME &mdash;</p>
+            <h2 class="section-title">About.</h2>
+            <div class="about-bio">
+                <p>I'm an undergraduate student at IIT Madras, interested in exploring the intersection of mathematics,
+                    logic and technology. My interests span software development, web development, AI/ML, data science
+                    and quantitative finance, with a curiosity for how these fields can be applied to solve complex
+                    problems and build practical solutions.</p>
+
+                <p>I'm currently strengthening my foundations in mathematics, DSA and competitive programming while
+                    exploring machine learning and quantitative finance. I'm learning C++ for problem-solving, Java for
+                    application development and Python for ML and data science, alongside developing my web development
+                    skills. I believe in learning by experimenting, building and improving through mistakes, while
+                    staying open to new ideas and opportunities.</p>
+            </div>
+            <div class="about-beyond">
+                <h3 class="beyond-tag">Beyond Code</h3>
+                <p>Chess · Music · Financial Markets · Economics · Business Case Studies · Cooking</p>
+            </div>
+        </div>
+
+        <div class="about-card">
+            <div class="card-tabs" role="tablist" aria-label="Profile views">
+                <button class="card-tab is-active" type="button" role="tab" aria-selected="true"
+                    data-target="json-panel">
+                    <span class="tab-icon">&fnof;</span> reyan.json
+                </button>
+                <button class="card-tab" type="button" role="tab" aria-selected="false" data-target="snapshot-panel">
+                    snapshot.txt
+                </button>
+            </div>
+
+            <div class="card-body">
+                <div class="tab-panel is-active" id="json-panel" role="tabpanel">
+                    <pre class="json-code"><code>{
+  <span class="json-key">"status"</span>: <span class="json-val">"First-year, B.Tech, IIT Madras"</span>,
+  <span class="json-key">"major"</span>: <span class="json-val">"Metallurgical &amp; Materials Engineering."</span>,
+  <span class="json-key">"domains"</span>: [<span class="json-val">"Software Engg."</span>, <span class="json-val">"AI/ML"</span>, <span class="json-val">"Data Science"</span>, <span class="json-val">"Quantitative Finance"</span>],
+  <span class="json-key">"clubs"</span>: [<span class="json-val">"PDC: Dy. Coord."</span>, <span class="json-val">"Sahaay: Dy. Coord."</span>, <span class="json-val">"Shaastra: Vol."</span>],
+  <span class="json-key">"learning"</span>: <span class="json-val">"DSA, ML, Web-Dev"</span>,
+  <span class="json-key">"active"</span>: <span class="json-val">"IITM Student Guide, AquaRoot, Minimax Tic-Tac-Toe"</span>
+}</code></pre>
+                </div>
+
+                <div class="tab-panel" id="snapshot-panel" role="tabpanel">
+                    <div class="snapshot-row">
+                        <span class="snapshot-label">Status</span>
+                        <span class="snapshot-value">First-year, B.Tech, IIT Madras</span>
+                    </div>
+                    <div class="snapshot-row">
+                        <span class="snapshot-label">Major</span>
+                        <span class="snapshot-value">Metallurgical &amp; Materials Engineering</span>
+                    </div>
+                    <div class="snapshot-row">
+                        <span class="snapshot-label">Domains</span>
+                        <span class="snapshot-value">Software Engg., AI/ML, Data Science, Quantitative Finance</span>
+                    </div>
+                    <div class="snapshot-row">
+                        <span class="snapshot-label">Clubs</span>
+                        <span class="snapshot-value">PDC: Dy. Coord., Sahaay: Dy. Coord., Shaastra: Vol.</span>
+                    </div>
+                    <div class="snapshot-row">
+                        <span class="snapshot-label">Learning</span>
+                        <span class="snapshot-value">DSA, ML, Web-Dev</span>
+                    </div>
+                    <div class="snapshot-row">
+                        <span class="snapshot-label">Active</span>
+                        <span class="snapshot-value">IITM Student Guide, AquaRoot, Minimax Tic-Tac-Toe</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="status-item">
+                    <span class="dot-indicator is-green"></span>
+                    <span>Chennai, IN &bull; <span id="chennai-time">3:26 PM</span> IST</span>
+                </div>
+                <div class="status-item">
+                    <span class="dot-indicator is-green"></span>
+                    <span>Available for Internships</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="journey" id="journey" aria-label="Journey">
+        <div class="journey-frame">
+            <div class="journey-topbar">
+                <div class="journey-heading-group">
+                    <p class="section-tag">02 // JOURNEY</p>
+                    <div class="journey-title-row">
+                        <h2 class="section-title">Journey.</h2>
+                        <p class="journey-sub">Interactive Roadmap &bull; Branching decision path</p>
+                    </div>
+                </div>
+
+                <div class="journey-controls">
+                    <button class="journey-expand-btn" id="open-journey-modal" type="button">
+                        View Full Timeline &#8599;
+                    </button>
+                    <div class="journey-filter-group" role="tablist" aria-label="Journey view filters">
+                        <button class="j-filter is-active" type="button" data-filter="all">All</button>
+                        <button class="j-filter" type="button" data-filter="main">Active Path</button>
+                        <button class="j-filter" type="button" data-filter="frontier">Frontier</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="journey-stage-wrap">
+                <div class="journey-viewport" id="journey-inline-viewport">
+                    <div class="journey-canvas" id="journey-inline-canvas"></div>
+                </div>
+                <aside class="journey-card" id="journey-inline-card" aria-live="polite"></aside>
+            </div>
+
+            <div class="journey-bottom-hint">
+                <span>Scroll horizontally to explore 2007 to 2026+</span>
+                <span>Click any node for details, photo, or branch highlight</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full-screen Journey Popup Modal -->
+    <div class="journey-modal" id="journey-modal" hidden aria-hidden="true" role="dialog" aria-modal="true"
+        aria-label="Full Journey Timeline">
+        <div class="journey-modal-backdrop" id="journey-modal-backdrop"></div>
+        <div class="journey-modal-window">
+            <div class="journey-modal-bar">
+                <h2 class="journey-modal-title">Journey Map.</h2>
+                <div class="journey-modal-actions">
+                    <div class="journey-filter-group" role="tablist" aria-label="Modal timeline filters">
+                        <button class="j-filter is-active" type="button" data-filter="all">All</button>
+                        <button class="j-filter" type="button" data-filter="main">Active</button>
+                        <button class="j-filter" type="button" data-filter="frontier">Frontier</button>
+                    </div>
+                    <button class="journey-expand-btn" id="close-journey-modal" type="button"
+                        aria-label="Close timeline">
+                        &times;
+                    </button>
+                </div>
+            </div>
+
+            <div class="journey-stage-wrap journey-stage-modal">
+                <div class="journey-viewport" id="journey-modal-viewport">
+                    <div class="journey-canvas" id="journey-modal-canvas"></div>
+                </div>
+                <aside class="journey-card" id="journey-modal-card" aria-live="polite"></aside>
+            </div>
+        </div>
+    </div>
+
+    <section class="projects" id="projects" aria-label="Projects">
+        <div class="projects-container">
+            <div class="projects-header">
+                <p class="section-tag">03 // PROJECTS</p>
+                <h2 class="section-title">Projects.</h2>
+                <p class="projects-sub">Index of systems, models, tools, and specifications.</p>
+            </div>
+
+            <!-- Side-by-side Horizontal Filters (Never a dropdown) -->
+            <div class="projects-filter-bar">
+                <div class="projects-filters" role="tablist" aria-label="Filter projects by domain">
+                    <button class="p-filter is-active" type="button" data-filter="all">All</button>
+                    <button class="p-filter" type="button" data-filter="sde">SDE</button>
+                    <button class="p-filter" type="button" data-filter="webdev">WebDev</button>
+                    <button class="p-filter" type="button" data-filter="ml">ML</button>
+                    <button class="p-filter" type="button" data-filter="quant">Quant</button>
+                    <button class="p-filter" type="button" data-filter="ds">DS</button>
+                    <button class="p-filter" type="button" data-filter="product">Product</button>
+                    <button class="p-filter" type="button" data-filter="others">Others</button>
+                </div>
+            </div>
+
+            <!-- Grid Container -->
+            <div class="projects-grid" id="projects-grid"></div>
+        </div>
+    </section>
+
+    <!-- 04 // EXPERIENCE -->
+    <section class="site-sec" id="experience" aria-label="Experience and Roles">
+        <div class="site-sec-wrap">
+            <p class="site-sec-tag">04 // Experience &amp; Roles <span class="site-sec-dot"></span></p>
+            <h2 class="site-sec-title">Experience.</h2>
+
+            <div class="exp-ledger">
+                <article class="exp-row">
+                    <div>
+                        <p class="exp-date">2026 — Present</p>
+                        <p class="exp-org">CFI, IIT Madras</p>
+                        <p class="exp-loc">Product Design Club</p>
+                    </div>
+                    <div>
+                        <h3 class="exp-role">Deputy Coordinator</h3>
+                        <p class="exp-desc">
+                            Serving as Deputy Coordinator of the Product Design Club at CFI, IIT Madras, working on
+                            AquaRoot, an intelligent irrigation system.
+                            Involved in product development, design thinking and translating real-world problems into
+                            practical technological solutions.
+                        </p>
+                        <div class="site-tag-row">
+                            <span class="site-tag">Product Design</span>
+                            <span class="site-tag">System Design</span>
+                            <span class="site-tag">Problem Solving</span>
+                        </div>
+                    </div>
+                    <span class="site-pill site-pill--active">Active</span>
+                </article>
+                <article class="exp-row">
+                    <div>
+                        <p class="exp-date">2026 — Present</p>
+                        <p class="exp-org">CFI, IIT Madras</p>
+                        <p class="exp-loc">Sahaay (Social Innovative Club)</p>
+                    </div>
+                    <div>
+                        <h3 class="exp-role">Deputy Coordinator</h3>
+                        <p class="exp-desc">
+                            Part of Sahaay, CFI's Social Innovation Club, working on multidisciplinary technology
+                            projects aimed at addressing real-world societal challenges.
+                            Exploring software, machine learning and hardware to develop affordable and impactful
+                            solutions.
+                        </p>
+                        <div class="site-tag-row">
+                            <span class="site-tag">Python</span>
+                            <span class="site-tag">Machine Learning</span>
+                            <span class="site-tag">CNN</span>
+                            <span class="site-tag">Embedded System</span>
+                            <span class="site-tag">3D Modelling</span>
+                        </div>
+                    </div>
+                    <span class="site-pill site-pill--active">Active</span>
+                </article>
+
+                <article class="exp-row">
+                    <div>
+                        <p class="exp-date">2026 — Present</p>
+                        <p class="exp-org">Shaastra, IIT Madras</p>
+                        <p class="exp-loc">MLOps Team</p>
+                    </div>
+                    <div>
+                        <h3 class="exp-role">MLOps Team Member</h3>
+                        <p class="exp-desc">
+                            Part of the MLOps team at Shaastra, exploring machine learning workflows and contributing to
+                            the development and deployment of ML-driven solutions.
+                        </p>
+                        <div class="site-tag-row">
+                            <span class="site-tag">Python</span>
+                            <span class="site-tag">Machine Learning</span>
+                            <span class="site-tag">MLOps</span>
+                        </div>
+                    </div>
+                    <span class="site-pill site-pill--active">Active</span>
+                </article>
+                <article class="exp-row">
+                    <div>
+                        <p class="exp-date">2026 — Present</p>
+                        <p class="exp-org">Shaastra, IIT Madras</p>
+                        <p class="exp-loc">WebOps Team</p>
+                    </div>
+                    <div>
+                        <h3 class="exp-role">WebOps Team Member</h3>
+                        <p class="exp-desc">
+                            Part of the WebOps team at Shaastra, IIT Madras, contributing to the development and
+                            maintenance of the festival's web infrastructure and digital platforms.
+                        </p>
+                        <div class="site-tag-row">
+                            <span class="site-tag">HTML</span>
+                            <span class="site-tag">CSS</span>
+                            <span class="site-tag">JavaScript</span>
+                            <span class="site-tag">Git/GitHub</span>
+                            <span class="site-tag">React</span>
+                        </div>
+                    </div>
+                    <span class="site-pill site-pill--active">Active</span>
+                </article>
+
+                <article class="exp-row">
+                    <div>
+                        <p class="exp-date">2026 — Present</p>
+                        <p class="exp-org">IIT Madras</p>
+                        <p class="exp-loc">Placement &amp; Internship Cell</p>
+                    </div>
+                    <div>
+                        <h3 class="exp-role">Volunteer</h3>
+                        <p class="exp-desc">
+                            Volunteering with IIT Madras's Placement and Internship Cell, assisting with recruitment
+                            operations, coordination and the smooth execution of placement and internship processes.
+                        </p>
+                        <div class="site-tag-row">
+                            <span class="site-tag">Operations</span>
+                            <span class="site-tag">Coordination</span>
+                        </div>
+                    </div>
+                    <span class="site-pill site-pill--done">Ongoing</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 05 // SKILLS -->
+    <section class="site-sec" id="skills" aria-label="Technical Skills">
+        <div class="site-sec-wrap">
+            <p class="site-sec-tag">05 // Technical Stack <span class="site-sec-dot"></span></p>
+            <h2 class="site-sec-title">Skills.</h2>
+
+            <div class="skills-bento">
+                <article class="skill-box skill-box--wide">
+                    <div class="skill-box-head">
+                        <div>
+                            <span class="skill-idx">01 // LANGUAGES</span>
+                            <h3 class="skill-name">Programming</h3>
+                        </div>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="skill-chip skill-chip--primary">C</span>
+                        <span class="skill-chip skill-chip--primary">C++</span>
+                        <span class="skill-chip skill-chip--primary">Python</span>
+                        <span class="skill-chip skill-chip--primary">Java</span>
+                    </div>
+                    <!-- <p class="skill-note">Algorithms, CP (Codeforces &amp; LeetCode) and software Development. -->
+                    </p>
+                </article>
+                <article class="skill-box skill-box--wide">
+                    <div class="skill-box-head">
+                        <div>
+                            <span class="skill-idx">02 // WEB LANGUAGES</span>
+                            <h3 class="skill-name">Web Development</h3>
+                        </div>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="skill-chip skill-chip--primary">HTML</span>
+                        <span class="skill-chip skill-chip--primary">CSS</span>
+                        <span class="skill-chip skill-chip--primary">JavaScript</span>
+                    </div>
+                    <!-- <p class="skill-note">Algorithms, CP (Codeforces &amp; LeetCode) and web interfaces. -->
+                    <!-- </p> -->
+                </article>
+
+                <article class="skill-box skill-box--narrow">
+                    <div class="skill-box-head">
+                        <div>
+                            <span class="skill-idx">03 // ML &amp; QUANT</span>
+                            <h3 class="skill-name">Data &amp; Solvers</h3>
+                        </div>
+                    </div>
+                    <div class="skill-chips">
+                        <!-- <span class="skill-chip skill-chip--primary">PyTorch</span> -->
+                        <span class="skill-chip">NumPy</span>
+                        <span class="skill-chip">Pandas</span>
+                        <span class="skill-chip">Matplotlib</span>
+                    </div>
+                    <!-- <p class="skill-note">Vision models, constraint solvers, and probability workflows.</p> -->
+                </article>
+
+                <article class="skill-box skill-box--half">
+                    <div class="skill-box-head">
+                        <div>
+                            <span class="skill-idx">04 // INFRASTRUCTURE</span>
+                            <h3 class="skill-name">Tools &amp; Platforms</h3>
+                        </div>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="skill-chip">Git</span>
+                        <span class="skill-chip">GitHub</span>
+                        <span class="skill-chip">Linux / WSL</span>
+                        <span class="skill-chip">Vercel</span>
+                        <span class="skill-chip">Supabase</span>
+                    </div>
+                </article>
+
+                <article class="skill-box skill-box--half">
+                    <div class="skill-box-head">
+                        <div>
+                            <span class="skill-idx">05 // PROTOTYPING</span>
+                            <h3 class="skill-name">Hardware &amp; CAD</h3>
+                        </div>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="skill-chip">Fusion 360</span>
+                        <!-- <span class="skill-chip">ESP32</span> -->
+                        <!-- <span class="skill-chip">Arduino</span> -->
+                        <span class="skill-chip">TinkerCAD</span>
+                    </div>
+                    <!-- <p class="skill-note">3-joint robotic arm CAD, SolarCare, and irrigation concepts.</p> -->
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 06 // CONTACT -->
+    <section class="site-sec" id="contact" aria-label="Contact">
+        <div class="site-sec-wrap">
+            <p class="site-sec-tag">06 // Contact <span class="site-sec-dot"></span></p>
+            <h2 class="site-sec-title">Contact.</h2>
+
+            <div class="contact-split">
+                <div class="contact-panel">
+                    <h3 class="contact-lead">Open to internships, research, and technical builds.</h3>
+                    <p class="contact-sub">
+                        Targeting SDE, Web Dev, AI/ML, Data Science and Quantitative Finance roles.
+                    </p>
+
+                    <div class="contact-email-row">
+                        <a class="contact-email" id="contact-email-addr"
+                            href="mailto:hello@reyankundu.com">reyankundu.school@gmail.com</a>
+                        <button class="contact-copy-btn" id="contact-copy-btn" type="button">Copy</button>
+                    </div>
+
+
+                    <div class="contact-profiles" aria-label="Profiles">
+                        <a class="profile-pill" href="https://github.com/Reyan-Kundu" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+
+                        <a class="profile-pill" href="https://www.linkedin.com/in/reyankundu/" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M6.94 8.5H3.56V19.5h3.38V8.5ZM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94ZM20.44 13.02c0-2.96-1.58-4.34-3.69-4.34-1.7 0-2.46.93-2.88 1.59V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.27-.66.87-1.35 1.89-1.35 1.34 0 1.87 1.02 1.87 2.51V19.5h3.38v-6.48Z" />
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <a class="profile-pill" href="https://codeforces.com/profile/Reyan_Kundu" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg class="cf-mark" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="2" y="9" width="5" height="12" rx="1.2" fill="#F4C522" />
+                                <rect x="9.5" y="4" width="5" height="17" rx="1.2" fill="#3B82F6" />
+                                <rect x="17" y="12" width="5" height="9" rx="1.2" fill="#EF4444" />
+                            </svg>
+                            <span>Codeforces</span>
+                        </a>
+
+                        <a class="profile-pill" href="https://leetcode.com/u/Reyan_Kundu/" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M15.4 4.6a1 1 0 0 1 1.4 1.4l-2.3 2.3 4.2 4.2a1 1 0 0 1-1.4 1.4l-4.2-4.2-5.4 5.4a3 3 0 0 0 4.2 4.2l2.1-2.1a1 1 0 1 1 1.4 1.4l-2.1 2.1a5 5 0 0 1-7.1-7.1l7.1-7.1a1 1 0 0 1 1.4 0Z" />
+                                <path d="M12.5 14.5h6.5a1 1 0 1 1 0 2h-6.5a1 1 0 1 1 0-2Z" />
+                            </svg>
+                            <span>LeetCode</span>
+                        </a>
+                    </div>
+                    <div class="contact-meta">
+                        <span>IIT Madras · Chennai ·</span>
+                        <span>SDE / ML / Quant ·</span>
+                        <span>~24h reply</span>
+                    </div>
+                </div>
+
+                <div class="contact-panel">
+                    <form class="contact-form" id="portfolio-contact-form">
+                        <div class="contact-field">
+                            <label for="pf-name">Name</label>
+                            <input id="pf-name" type="text" placeholder="Your name" required />
+                        </div>
+                        <div class="contact-field">
+                            <label for="pf-email">Email</label>
+                            <input id="pf-email" type="email" placeholder="you@example.com" required />
+                        </div>
+                        <div class="contact-field">
+                            <label for="pf-msg">Message</label>
+                            <textarea id="pf-msg" placeholder="Share context, role, or project details..."
+                                required></textarea>
+                        </div>
+                        <button class="contact-submit" type="submit">Send Message →</button>
+                        <p class="contact-status" id="portfolio-contact-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-ftr">
+        <div class="site-sec-wrap">
+            <div class="site-ftr-top">
+                <div>
+                    <p class="site-ftr-brand">REYAN KUNDU</p>
+                    <p class="site-ftr-motto">explore · build · improve</p>
+                </div>
+                <nav class="site-ftr-nav" aria-label="Footer links">
+                    <a href="#journey">Journey</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+            <div class="site-ftr-bottom">
+                <span>© 2026 Reyan Kundu · IIT Madras (B.Tech MME)</span>
+                <a class="site-ftr-top-link" href="#top">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/journey-data.js" defer></script>
+    <script src="./js/journey.js" defer></script>
+    <script src="./js/projects-data.js" defer></script>
+    <script src="./js/projects.js" defer></script>
+    <script src="./js/sections.js" defer></script>
 </body>
+
 </html>

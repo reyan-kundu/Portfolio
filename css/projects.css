@@ -1,0 +1,273 @@
+/* Projects Section: Modern Editorial Cards */
+.projects {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+.projects-container {
+    width: 100%;
+}
+
+.projects-header {
+    margin-bottom: 24px;
+}
+
+.projects-header .section-tag {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 11px;
+    font-weight: 600;
+    color: #777873;
+    letter-spacing: 0.12em;
+    margin: 0 0 6px;
+}
+
+.projects-header .section-title {
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 42px;
+    font-weight: 500;
+    color: #20211F;
+    margin: 0 0 6px;
+}
+
+.projects-sub {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    color: #777873;
+    margin: 0;
+}
+
+/* Side-by-side horizontal filters (no dropdown, scrolls horizontally on mobile if needed) */
+.projects-filter-bar {
+    margin-bottom: 28px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.projects-filter-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.projects-filters {
+    display: inline-flex;
+    gap: 8px;
+    padding: 2px 0;
+}
+
+.p-filter {
+    border: 1px solid #DCDAD3;
+    background: transparent;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12.5px;
+    color: #555651;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.p-filter:hover {
+    border-color: #20211F;
+    color: #20211F;
+}
+
+.p-filter.is-active {
+    background: #344C3B;
+    border-color: #344C3B;
+    color: #F7F6F2;
+    font-weight: 500;
+}
+
+/* 3-Column Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Project Card */
+.project-card {
+    background: #FFFFFF;
+    border: 1px solid #DCDAD3;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover {
+    border-color: #344C3B;
+}
+
+.p-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 14px 10px;
+    border-bottom: 1px solid #F0EDE6;
+}
+
+.p-card-meta {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #777873;
+}
+
+.p-card-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: #EFECE5;
+    color: #555651;
+}
+
+.p-card-status--shipped { background: #E4EFE3; color: #2E5236; }
+.p-card-status--active { background: #E6EEF5; color: #284D6B; }
+.p-card-status--deployed { background: #EFE4D6; color: #6E451F; }
+.p-card-status--prototype { background: #ECE8F0; color: #4B2B6E; }
+
+.p-card-status-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* Image Container */
+.p-card-media {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #F7F6F2;
+    overflow: hidden;
+    position: relative;
+    border-bottom: 1px solid #EFECE5;
+}
+
+.p-card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .p-card-media img {
+    transform: scale(1.02);
+}
+
+.p-card-media-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    color: #9C9990;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 10px;
+    text-align: center;
+    background: #F0EDE6;
+}
+
+.p-card-body {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.p-card-title {
+    margin: 0 0 6px;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 19px;
+    font-weight: 500;
+    color: #20211F;
+}
+
+.p-card-desc {
+    margin: 0 0 14px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #555651;
+    flex: 1;
+}
+
+.p-card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 14px;
+}
+
+.p-tag {
+    font-family: "DM Sans", sans-serif;
+    font-size: 10.5px;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: #F0EDE6;
+    color: #555651;
+    border: 1px solid #E2DDD3;
+}
+
+.p-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10px;
+    border-top: 1px solid #F0EDE6;
+}
+
+.p-card-link {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: #344C3B;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.p-card-link:hover {
+    color: #B85D43;
+}
+
+.p-card-team {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 10.5px;
+    color: #777873;
+    white-space: nowrap;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 920px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .projects {
+        padding: 40px 16px;
+    }
+    
+    .projects-header .section-title {
+        font-size: 32px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}

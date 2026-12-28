@@ -1,0 +1,27 @@
+# OS metadata (Windows & macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment and deployment configs
+.env
+.env.local
+.vercel
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+sig-capture.html
+
+# Local tooling (if using npm scripts or formatters)
+node_modules/
